@@ -1,0 +1,7 @@
+CustomerID,Gender,Age,Annual Income (k$),Spending Score (1-100)
+1,Male,19.0,15,39
+2,Female,21.0,16,81
+3,Female,,17,6
+4,Male,23.0,18,77
+5,Female,31.0,19,40
+5,Female,31.0,19,40
